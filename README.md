@@ -1,7 +1,4 @@
 # padavan #
-说明：本firmware增加编译了openVPN，K2P刷入后，需SSH登入，运行cp -pL /bin/openssl /opt/bin/openssl
-才能在“VPN服务器--客户端账号”页面，显示“导出client.ovpn“链接
-
 
 This project is based on original rt-n56u with latest mtk 4.4.198 kernel, which is fetch from D-LINK GPL code.
 
