@@ -2952,7 +2952,7 @@ openssl_util_hook(int eid, webs_t wp, int argc, char **argv)
 {
 	int has_openssl_util = 0;
 
-	if (f_exists("/usr/bin/openssl") || f_exists("/opt/bin/openssl"))
+	if (f_exists("/usr/bin/openssl") || f_exists("/opt/bin/openssl") || f_exists("/bin/openssl"))
 		has_openssl_util = 1;
 
 	websWrite(wp, "function openssl_util_found() { return %d;}\n", has_openssl_util);
